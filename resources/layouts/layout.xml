@@ -1,0 +1,16 @@
+<layout id="WatchFace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <drawable class="Background" />
+    <label id="TimeLabel" x="center" y="center" font="@Fonts.TimeFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_BLUE" />
+    <label id="AmPm" x="90%" y="center" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="HeartRate" x="20%" y="80%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="Calorie" x="75%" y="25%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="Battery" x="center" y="85%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="tempH" x="center" y="10%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="tempL" x="center" y="20%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="Altitude" x="23%" y="25%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="Date" x="77%" y="80%" font="@Fonts.InfoFont" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" /> 
+    <bitmap id="HRIcon" x="12%" y="65%" filename="../drawables/HRIcon.png" />
+    <bitmap id="BatteryIcon" x="center" y="65%" filename="../drawables/batteryIcon.png" />
+    <bitmap id="CalorieIcon" x="65%" y="7%" filename="../drawables/CalorieIcon.png" />
+    <bitmap id="AltitudeIcon" x="15%" y="7%" filename="../drawables/elevationIcon.png" />
+</layout>

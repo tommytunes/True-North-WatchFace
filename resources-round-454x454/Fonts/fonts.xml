@@ -1,0 +1,4 @@
+<fonts>
+    <font id="TimeFont" filename="tactical-120.fnt" antialias="true" />
+    <font id="InfoFont" filename="tactical-20.fnt" antialias="true" />
+</fonts>
